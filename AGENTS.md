@@ -1,4 +1,4 @@
-# Agent Guidelines — El-Hamd Radiology Center
+# Agent Guidelines — Al-Hamd Radiology Center
 
 > [!IMPORTANT]
 > Keep the `main` branch in a **working, deployable state** at all times.

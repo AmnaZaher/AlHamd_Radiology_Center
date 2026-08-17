@@ -38,13 +38,13 @@ export function Header() {
         <a href="#home" className="flex items-center gap-2.5 transition-transform hover:opacity-90">
           <img
             src={logoSrc}
-            alt="El-Hamd Radiology Center Logo"
+            alt="Al-Hamd Radiology Center Logo"
             className="size-10 rounded-xl object-contain shadow-xs"
           />
           <span className="flex flex-col leading-tight">
             <span className="text-sm font-bold sm:text-base">{tr(t.brand)}</span>
             <span className="text-[11px] text-muted-foreground">
-              {lang === "ar" ? "El-Hamd Radiology Center" : "مركز الحمد للأشعة"}
+              {lang === "ar" ? "Al-Hamd Radiology Center" : "مركز الحمد للأشعة"}
             </span>
           </span>
         </a>

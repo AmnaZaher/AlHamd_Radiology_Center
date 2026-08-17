@@ -1,6 +1,6 @@
-# مركز الحمد للأشعة — El-Hamd Radiology Center
+# مركز الحمد للأشعة — Al-Hamd Radiology Center
 
-> A modern, bilingual (Arabic / English) marketing website for **El-Hamd Radiology Center** — a medical imaging facility offering ultrasound, Doppler, echocardiography, and cardiac diagnostics.
+> A modern, bilingual (Arabic / English) marketing website for **Al-Hamd Radiology Center** — a medical imaging facility offering ultrasound, Doppler, echocardiography, and cardiac diagnostics.
 
 ---
 
@@ -102,7 +102,7 @@ Language content lives in [`src/lib/site.ts`](src/lib/site.ts). The `SiteProvide
 
 |                      |                                                   |
 | -------------------- | ------------------------------------------------- |
-| **Clinic**           | مركز الحمد للأشعة — El-Hamd Radiology Center      |
+| **Clinic**           | مركز الحمد للأشعة — Al-Hamd Radiology Center      |
 | **Phone / WhatsApp** | +20 101 764 8434                                  |
 | **Hours**            | Sat–Thu 09:00–23:00 · Fri 15:00–23:00             |
 | **Specialty**        | Radiology (Ultrasound, Doppler, Echocardiography) |
@@ -111,4 +111,4 @@ Language content lives in [`src/lib/site.ts`](src/lib/site.ts). The `SiteProvide
 
 ## 📜 License
 
-This project is proprietary. All rights reserved © El-Hamd Radiology Center.
+This project is proprietary. All rights reserved © Al-Hamd Radiology Center.

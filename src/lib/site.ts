@@ -83,7 +83,7 @@ export const HOURS = [
 ];
 
 export const t = {
-  brand: { en: "El-Hamd Radiology Center", ar: "مركز الحمد للأشعة" },
+  brand: { en: "Al-Hamd Radiology Center", ar: "مركز الحمد للأشعة" },
   nav: {
     home: { en: "Home", ar: "الرئيسية" },
     services: { en: "Services", ar: "الخدمات" },
@@ -176,34 +176,40 @@ export const t = {
   about: {
     title: { en: "About Us", ar: "من نحن" },
     body: {
-      en: "El-Hamd Radiology Center was founded with one goal: to make accurate diagnostic imaging accessible, comfortable and affordable for every family in our community. Our team combines years of clinical experience with modern imaging technology to deliver reports doctors trust and patients understand. From the moment you walk in, our staff is here to explain each step, respect your privacy and get you on your way quickly.",
+      en: "Al-Hamd Radiology Center was founded with one goal: to make accurate diagnostic imaging accessible, comfortable and affordable for every family in our community. Our team combines years of clinical experience with modern imaging technology to deliver reports doctors trust and patients understand. From the moment you walk in, our staff is here to explain each step, respect your privacy and get you on your way quickly.",
       ar: "تأسس مركز الحمد للأشعة بهدف واحد: أن يكون التشخيص الدقيق متاحاً ومريحاً وبسعر مناسب لكل أسرة. يجمع فريقنا بين سنوات من الخبرة الطبية وأحدث أجهزة التصوير، لنقدّم تقارير يثق بها الأطباء ويفهمها المرضى. ومن أول لحظة تدخلون فيها المركز، يشرح لكم فريقنا كل خطوة ويحافظ على خصوصيتكم وينهي إجراءاتكم بسرعة.",
     },
   },
   team: {
     title: { en: "Our Doctors", ar: "فريق الأطباء" },
     sub: {
-      en: "Placeholder profiles — real names and photos to be added.",
-      ar: "بيانات مبدئية — سيتم إضافة الأسماء والصور الحقيقية.",
+      en: "A dedicated team of senior consultants and medical imaging specialists.",
+      ar: "نخبة متميزة من كبار الاستشاريين والأخصائيين لتقديم أعلى مستويات الدقة والرعاية.",
     },
     members: [
       {
-        en: "Dr. Name Placeholder",
-        ar: "د. الاسم هنا",
-        specEn: "Consultant Radiologist",
-        specAr: "استشاري أشعة",
+        en: "Dr. Zaher Hamdan",
+        ar: "د. زاهر حمدان",
+        specEn: "Senior Consultant - Diagnostic Radiology",
+        specAr: "استشاري أول أشعة تشخيصية",
       },
       {
-        en: "Dr. Name Placeholder",
-        ar: "د. الاسم هنا",
-        specEn: "Ultrasound Specialist",
-        specAr: "أخصائي سونار",
+        en: "Dr. Evelin Saber",
+        ar: "د. أيفيلين صابر",
+        specEn: "Radiology Specialist",
+        specAr: "أخصائية أشعة",
       },
       {
-        en: "Dr. Name Placeholder",
-        ar: "د. الاسم هنا",
-        specEn: "Cardiology & Echo",
-        specAr: "قلب وإيكو",
+        en: "Dr. Mohamed Abdullah",
+        ar: "د. محمد عبدالله",
+        specEn: "Radiology Specialist",
+        specAr: "أخصائي أشعة",
+      },
+      {
+        en: "Dr. Ahmed Talaat",
+        ar: "د. أحمد طلعت",
+        specEn: "Cardiology Consultant",
+        specAr: "استشاري قلب",
       },
     ],
   },
@@ -290,8 +296,8 @@ export const t = {
   contact: {
     title: { en: "Location & Contact", ar: "العنوان والتواصل" },
     address: {
-      en: "Center address placeholder — to be replaced by the client.",
-      ar: "عنوان المركز (نص مبدئي) — يتم استبداله ببيانات المركز.",
+      en: "Luxor: Television St., entrance of El-Marwa Hotel St., next to Jasmine Stores",
+      ar: "الأقصر: شارع التليفزيون، أول شارع فندق المروة، بجوار محلات جاسمين",
     },
     phoneLabel: { en: "Phone / WhatsApp", ar: "الهاتف / واتساب" },
   },

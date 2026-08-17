@@ -5,7 +5,7 @@ import { useSite } from "@/lib/i18n";
 export function Floating() {
   const { tr } = useSite();
   const greeting = tr({
-    en: "Hello El-Hamd Radiology Center, I'd like to ask about a test.",
+    en: "Hello Al-Hamd Radiology Center, I'd like to ask about a test.",
     ar: "السلام عليكم مركز الحمد للأشعة، أود الاستفسار عن أحد الفحوصات.",
   });
 

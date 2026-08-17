@@ -117,7 +117,7 @@ export function Hero() {
             width={1600}
             height={1200}
             alt={tr({
-              en: "Ultrasound probe emitting imaging waves — El-Hamd Radiology Center",
+              en: "Ultrasound probe emitting imaging waves — Al-Hamd Radiology Center",
               ar: "مجس سونار يصدر موجات التصوير — مركز الحمد للأشعة",
             })}
             className="card-elevated w-full rounded-3xl border border-border object-cover transition-transform duration-500 hover:scale-[1.01]"
@@ -252,7 +252,7 @@ export function About() {
 
       <div className="mt-14">
         <Heading title={tr(t.team.title)} sub={tr(t.team.sub)} />
-        <div className="grid gap-4 sm:grid-cols-3">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {t.team.members.map((m, i) => (
             <Reveal key={i} delay={i * 60}>
               <div className="rounded-2xl border border-border bg-card p-6 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
@@ -480,7 +480,7 @@ export function Contact() {
           <iframe
             src={CONTACT.mapEmbed}
             title={tr({
-              en: "El-Hamd Radiology Center location map",
+              en: "Al-Hamd Radiology Center location map",
               ar: "خريطة موقع مركز الحمد للأشعة",
             })}
             loading="lazy"
@@ -548,7 +548,7 @@ export function Footer() {
         <div>
           <h3 className="font-bold">{tr(t.brand)}</h3>
           <p className="mt-1 text-sm text-muted-foreground">
-            {tr({ en: "مركز الحمد للأشعة", ar: "El-Hamd Radiology Center" })}
+            {tr({ en: "مركز الحمد للأشعة", ar: "Al-Hamd Radiology Center" })}
           </p>
           <p className="mt-3 text-sm text-muted-foreground">{tr(t.footer.desc)}</p>
           <div className="mt-4 flex gap-3">
@@ -564,7 +564,7 @@ export function Footer() {
             <a
               href={waLink(
                 tr({
-                  en: "Hello El-Hamd Radiology Center, I'd like to ask a question.",
+                  en: "Hello Al-Hamd Radiology Center, I'd like to ask a question.",
                   ar: "السلام عليكم مركز الحمد للأشعة، أود الاستفسار عن خدمة.",
                 }),
               )}

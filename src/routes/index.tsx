@@ -16,9 +16,9 @@ import {
   WhyUs,
 } from "@/components/site/Sections";
 
-const TITLE = "مركز الحمد للأشعة | El-Hamd Radiology Center";
+const TITLE = "مركز الحمد للأشعة | Al-Hamd Radiology Center";
 const DESC =
-  "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. El-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results.";
+  "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. Al-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -38,11 +38,17 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "MedicalClinic",
-          name: "El-Hamd Radiology Center",
+          name: "Al-Hamd Radiology Center",
           alternateName: "مركز الحمد للأشعة",
           description: DESC,
           telephone: "+201017648434",
           medicalSpecialty: "Radiology",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Television St., entrance of El-Marwa Hotel St., next to Jasmine Stores",
+            addressLocality: "Luxor",
+            addressCountry: "EG",
+          },
           openingHours: ["Sa-Th 09:00-23:00", "Fr 15:00-23:00"],
         }),
       },
