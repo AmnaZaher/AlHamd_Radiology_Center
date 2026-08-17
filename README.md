@@ -17,18 +17,18 @@
 
 ## 🛠️ Tech Stack
 
-| Layer | Technology |
-|---|---|
-| Framework | [TanStack Start](https://tanstack.com/start) (React 19, file-based routing) |
-| Language | TypeScript |
-| Styling | Tailwind CSS v4 |
-| UI Components | Radix UI + shadcn/ui primitives |
-| Data Fetching | TanStack Query |
-| Forms | React Hook Form + Zod |
-| Icons | Lucide React |
-| Fonts | Cairo (Arabic) · Plus Jakarta Sans (Latin) |
-| Build Tool | Vite 8 |
-| Package Manager | Bun |
+| Layer           | Technology                                                                  |
+| --------------- | --------------------------------------------------------------------------- |
+| Framework       | [TanStack Start](https://tanstack.com/start) (React 19, file-based routing) |
+| Language        | TypeScript                                                                  |
+| Styling         | Tailwind CSS v4                                                             |
+| UI Components   | Radix UI + shadcn/ui primitives                                             |
+| Data Fetching   | TanStack Query                                                              |
+| Forms           | React Hook Form + Zod                                                       |
+| Icons           | Lucide React                                                                |
+| Fonts           | Cairo (Arabic) · Plus Jakarta Sans (Latin)                                  |
+| Build Tool      | Vite 8                                                                      |
+| Package Manager | Bun                                                                         |
 
 ---
 
@@ -100,12 +100,12 @@ Language content lives in [`src/lib/site.ts`](src/lib/site.ts). The `SiteProvide
 
 ## 📞 Contact & Clinic Info
 
-| | |
-|---|---|
-| **Clinic** | مركز الحمد للأشعة — El-Hamd Radiology Center |
-| **Phone / WhatsApp** | +20 101 764 8434 |
-| **Hours** | Sat–Thu 09:00–23:00 · Fri 15:00–23:00 |
-| **Specialty** | Radiology (Ultrasound, Doppler, Echocardiography) |
+|                      |                                                   |
+| -------------------- | ------------------------------------------------- |
+| **Clinic**           | مركز الحمد للأشعة — El-Hamd Radiology Center      |
+| **Phone / WhatsApp** | +20 101 764 8434                                  |
+| **Hours**            | Sat–Thu 09:00–23:00 · Fri 15:00–23:00             |
+| **Specialty**        | Radiology (Ultrasound, Doppler, Echocardiography) |
 
 ---
 

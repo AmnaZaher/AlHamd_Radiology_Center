@@ -10,28 +10,39 @@ export function Floating() {
   });
 
   const base =
-    "flex size-13 items-center justify-center rounded-full text-primary-foreground shadow-lg transition-transform hover:scale-105 active:scale-95";
+    "flex size-12 sm:size-14 items-center justify-center rounded-full text-white shadow-xl transition-all duration-300 hover:scale-110 active:scale-95";
 
   return (
-    <div className="fixed bottom-5 end-4 z-50 flex flex-col gap-3">
+    <div
+      className="fixed bottom-5 end-4 z-50 flex flex-col gap-2.5 sm:gap-3"
+      role="region"
+      aria-label={tr({ en: "Quick contact actions", ar: "أزرار التواصل السريع" })}
+    >
       <a
         href={waLink(greeting)}
         target="_blank"
         rel="noopener noreferrer"
-        className={`${base} bg-success`}
+        className={`${base} bg-[#25D366] hover:bg-[#20ba59]`}
         aria-label={tr({ en: "Chat on WhatsApp", ar: "تواصل عبر واتساب" })}
+        title={tr({ en: "WhatsApp", ar: "واتساب" })}
       >
         <MessageCircle className="size-6" />
       </a>
-      <a href={`tel:${CONTACT.phone}`} className={`${base} bg-primary`} aria-label={tr(t.cta.call)}>
+      <a
+        href={`tel:${CONTACT.phone}`}
+        className={`${base} bg-primary hover:bg-primary/90`}
+        aria-label={tr(t.cta.call)}
+        title={tr(t.cta.call)}
+      >
         <Phone className="size-6" />
       </a>
       <a
         href={CONTACT.facebook}
         target="_blank"
         rel="noopener noreferrer"
-        className={`${base} bg-accent text-accent-foreground`}
+        className={`${base} bg-[#1877F2] hover:bg-[#166fe5]`}
         aria-label="Facebook"
+        title="Facebook"
       >
         <Facebook className="size-6" />
       </a>

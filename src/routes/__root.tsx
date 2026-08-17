@@ -83,9 +83,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:title", content: "مركز الحمد للأشعة | Al-Hamd Radiology Center" },
       { name: "twitter:title", content: "مركز الحمد للأشعة | Al-Hamd Radiology Center" },
-      { name: "description", content: "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. Al-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results." },
-      { property: "og:description", content: "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. Al-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results." },
-      { name: "twitter:description", content: "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. Al-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results." },
+      {
+        name: "description",
+        content:
+          "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. Al-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results.",
+      },
+      {
+        property: "og:description",
+        content:
+          "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. Al-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results.",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "مركز الحمد للأشعة: سونار، دوبلر، إيكو ورسم قلب بدقة وسرعة. Al-Hamd Radiology Center — ultrasound, Doppler and cardiac imaging with same-day results.",
+      },
       { property: "og:image", content: "/og-image.png" },
       { name: "twitter:image", content: "/og-image.png" },
     ],

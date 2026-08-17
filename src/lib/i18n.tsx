@@ -65,10 +65,22 @@ export function useSite() {
   return ctx;
 }
 
-export function Reveal({ children, className = "", delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
+export function Reveal({
+  children,
+  className = "",
+  delay = 0,
+}: {
+  children: ReactNode;
+  className?: string;
+  delay?: number;
+}) {
   const [shown, setShown] = useState(false);
   const ref = useCallback((node: HTMLDivElement | null) => {
     if (!node) return;
+    if (typeof window === "undefined" || !("IntersectionObserver" in window)) {
+      setShown(true);
+      return;
+    }
     const io = new IntersectionObserver(
       (entries) => {
         if (entries[0]?.isIntersecting) {
@@ -76,7 +88,7 @@ export function Reveal({ children, className = "", delay = 0 }: { children: Reac
           io.disconnect();
         }
       },
-      { rootMargin: "-40px" },
+      { rootMargin: "0px 0px -20px 0px", threshold: 0.05 },
     );
     io.observe(node);
   }, []);
